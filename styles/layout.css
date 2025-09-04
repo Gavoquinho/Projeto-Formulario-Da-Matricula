@@ -1,0 +1,26 @@
+#app {
+    display: grid;
+    grid-template-columns: 51.25% 48.75%; /*regra de 3 usada para calcular as duas metades da pagina*/
+
+    height: 100vh;
+    overflow: hidden;
+}
+
+main {
+    overflow: auto;
+    padding: 4rem; /*para descobrir o "rem" divida o padding e/ou as laterais por 16 (valor do rem) para obter o valor do "rem" */
+
+    & .main-container {
+        max-width: 33rem;
+        margin-left: auto;
+    }
+}
+
+aside {
+    background-color: var(--surface-secondary);
+    padding: 4rem;
+
+    & .aside-container {
+        max-width: 31rem;
+    }
+}
